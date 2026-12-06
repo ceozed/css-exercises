@@ -1,0 +1,30 @@
+.yo {
+    background-color: dimgray;
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    }
+
+.two {
+    color: blue;
+    font-size: 50px; 
+
+}
+
+.three {
+    background-color: rgb(236, 202, 113);
+    color: black;
+    font-size: 30px;
+}
+
+.four {
+    background-color: rgb(168, 238, 27);
+    color: black;
+    font-size: 40px;
+}
+
+
+.five {
+    background-color: hotpink;
+    color: black;
+    font-size: xx-large;
+}
